@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="fa">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Vibecode — وب‌سایت ساده</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container">
+        <a class="brand" href="#">Vibecode</a>
+        <button id="nav-toggle" class="nav-toggle" aria-label="باز کردن منو">☰</button>
+        <nav id="main-nav" class="main-nav">
+          <ul>
+            <li><a href="#hero">خانه</a></li>
+            <li><a href="#features">قابلیت‌ها</a></li>
+            <li><a href="#contact">تماس</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section id="hero" class="hero">
+        <div class="container">
+          <h1>سلام! این یک وب‌سایت نمونه است</h1>
+          <p>با HTML، CSS و JavaScript ساده ساخته شده است. از اینجا شروع کنید و آن را مطابق نیازتان گسترش دهید.</p>
+          <p><a class="cta" href="#features">شروع کنید</a></p>
+        </div>
+      </section>
+
+      <section id="features" class="features">
+        <div class="container grid">
+          <article>
+            <h3>پاسخگو</h3>
+            <p>طرح ساده و واکنش‌گرا که در موبایل و دسکتاپ خوب نمایش می‌دهد.</p>
+          </article>
+          <article>
+            <h3>سریع</h3>
+            <p>فایل‌های سبک و بدون وابستگی‌های خارجی برای بارگذاری سریع.</p>
+          </article>
+          <article>
+            <h3>قابل توسعه</h3>
+            <p>می‌توانید ماژول‌ها، فریم‌ورک‌ها یا ابزارهای ساخت را اضافه کنید.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="contact" class="contact">
+        <div class="container">
+          <h2>تماس با ما</h2>
+          <form id="contact-form" novalidate>
+            <label for="name">نام</label>
+            <input id="name" name="name" type="text" required />
+
+            <label for="email">ایمیل</label>
+            <input id="email" name="email" type="email" required />
+
+            <label for="message">پیام</label>
+            <textarea id="message" name="message" rows="4" required></textarea>
+
+            <button type="submit">ارسال</button>
+            <p id="form-success" class="success" aria-live="polite" hidden>پیام با موفقیت ارسال شد (شبیه‌سازی)</p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>© 2025 Vibecode — نمونه آموزشی</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
